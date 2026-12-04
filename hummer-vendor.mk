@@ -934,6 +934,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/hummer/proprietary/odm/lib64/camera/libafCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam2.bin \
     vendor/oneplus/hummer/proprietary/odm/lib64/camera/libafCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libafCustomParam_Cam3.bin \
     vendor/oneplus/hummer/proprietary/odm/lib64/camera/libpdCustomParam_Cam0.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam0.bin \
+    vendor/oneplus/hummer/proprietary/odm/lib64/camera/libpdCustomParam_Cam2.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam2.bin \
+    vendor/oneplus/hummer/proprietary/odm/lib64/camera/libpdCustomParam_Cam3.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/libpdCustomParam_Cam3.bin \
     vendor/oneplus/hummer/proprietary/odm/lib64/camera/revision.txt:$(TARGET_COPY_OUT_ODM)/lib64/camera/revision.txt \
     vendor/oneplus/hummer/proprietary/odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_ODM)/vendor/etc/wifi/WCNSS_qcom_cfg.ini \
     vendor/oneplus/hummer/proprietary/vendor/etc/acdbdata/sun_mtp/acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/sun_mtp/acdb_cal.acdb \
@@ -1246,6 +1248,7 @@ PRODUCT_PACKAGES += \
     com.qti.qseeutils \
     com.qti.settings.sm8750 \
     com.qti.stats.common \
+    com.qti.stats.sotr \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.nonlinearmapper \
@@ -1291,6 +1294,7 @@ PRODUCT_PACKAGES += \
     libcom.qti.chinodeutils \
     libcommonchiutils \
     libdepthcomputation \
+    libdscaalgo \
     libhdr10plus \
     libhdr_stub \
     libhme \
@@ -1346,11 +1350,11 @@ PRODUCT_PACKAGES += \
     libQnnHtpV79Stub.aiboost \
     libQnnSystem.aiboost \
     libQnnHtpV79Skel.aiframe_signed \
-    libQnnHtpV79Skel.aiframe_unsigned \
     libQnnHtp.aiframe \
     libQnnHtpPrepare.aiframe \
     libQnnHtpV79Stub.aiframe \
     libQnnSystem.aiframe \
+    libaiboost_litert \
     libaiboost_qnn_external_delegate \
     libqcom_llm \
     libtransformer_lite \
@@ -1493,6 +1497,7 @@ PRODUCT_PACKAGES += \
     libocce3a \
     libocompression \
     liboplus_audiox \
+    liboplus_lightsensorprovider \
     liboplusdfx \
     libopluspdparam \
     liboprec_audrec \
@@ -1535,7 +1540,6 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libktveffect_so \
     odm_lib_rfsa_adsp_libsixth_rx_v3_so \
     odm_lib_rfsa_adsp_nlc_bgth_v1_5_so \
-    odm_lib_rfsa_adsp_oplusmss_unsigned_libQnnHtpV79Skel_so \
     vendor.qti.camera.aon-impl.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
     vendor.qti.camera.provider.xml \

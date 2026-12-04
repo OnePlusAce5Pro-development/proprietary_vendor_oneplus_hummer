@@ -5024,9 +5024,8 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libsync",
                 "libfastcvopt",
-                "libscveObjectTracker",
-                "libproj_sot",
                 "com.qti.stats.common",
+                "com.qti.stats.sotr",
                 "libz",
                 "libc++",
                 "libc",
@@ -7191,6 +7190,48 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "com.qti.stats.sotr",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/com.qti.stats.sotr.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libcutils",
+                "liblog",
+                "libsync",
+                "libutils",
+                "libcamxcoreutils",
+                "libcommonchiutils",
+                "libhardware",
+                "libhidlbase",
+                "libhidltransport",
+                "libcamera_metadata",
+                "libcamxcommonutils",
+                "libcamxods",
+                "libcamxsettingsmanager",
+                "libqti_vndfwk_detect",
+                "libcdsprpc",
+                "libfastcvopt",
+                "libbitmlenginev2",
+                "libopencv",
+                "libm",
+                "libc",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "com.qualcomm.mcx.distortionmapper",
     owner: "oneplus",
     strip: {
@@ -7579,6 +7620,7 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.camera_rfi-V1-service-impl",
                 "libcam.odnn.interface",
                 "libopluscameraframeboost",
+                "liboplus_lightsensorprovider",
                 "libeva",
                 "libsynx",
                 "libolc_vnd",
@@ -8943,6 +8985,47 @@ cc_prebuilt_library_shared {
                 "libm",
                 "libdl",
                 "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libdscaalgo",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libdscaalgo.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libcutils",
+                "liblog",
+                "libsync",
+                "libutils",
+                "libcamxcoreutils",
+                "libcommonchiutils",
+                "libhardware",
+                "libhidlbase",
+                "libhidltransport",
+                "libcamera_metadata",
+                "libcamxcommonutils",
+                "libcamxods",
+                "libcamxsettingsmanager",
+                "libqti_vndfwk_detect",
+                "libcdsprpc",
+                "libopencv",
+                "libz",
+                "libc",
+                "libm",
+                "libdl",
             ],
         },
     },
@@ -10790,27 +10873,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libQnnHtpV79Skel.aiframe_unsigned",
-    stem: "libQnnHtpV79Skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/aiframe/cdsp/unsigned/libQnnHtpV79Skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "aiframe/cdsp/unsigned",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libQnnHtp.aiframe",
     stem: "libQnnHtp",
     owner: "oneplus",
@@ -10906,6 +10968,31 @@ cc_prebuilt_library_shared {
                 "libm",
                 "libdl",
                 "liblog",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "aiframe",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaiboost_litert",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/aiframe/libaiboost_litert.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libm",
+                "libdl",
+                "libc",
             ],
         },
     },
@@ -11796,6 +11883,7 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.camera.aon-service-impl",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorbridge",
+                "liboplus_lightsensorprovider",
                 "libbinder_ndk",
                 "vendor.oplus.hardware.charger-V5-ndk",
                 "liboutils",
@@ -12003,7 +12091,6 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libselinux",
                 "libexif-jpeg-aps",
-                "libextendfile",
                 "libalog",
                 "libc++",
                 "libc",
@@ -14963,6 +15050,39 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "liboplus_lightsensorprovider",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/liboplus_lightsensorprovider.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libutils",
+                "libbinder_ndk",
+                "libhwconfigurationutil",
+                "libui",
+                "liblog",
+                "libcutils",
+                "libsensorbridge",
+                "android.hardware.camera.provider-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "liboplusdfx",
     owner: "oneplus",
     strip: {
@@ -15810,15 +15930,6 @@ prebuilt_rfsa {
     owner: "oneplus",
     src: "proprietary/odm/lib/rfsa/adsp/nlc_bgth_v1_5.so",
     relative_install_path: "adsp",
-    device_specific: true,
-}
-
-prebuilt_rfsa {
-    name: "odm_lib_rfsa_adsp_oplusmss_unsigned_libQnnHtpV79Skel_so",
-    filename: "libQnnHtpV79Skel.so",
-    owner: "oneplus",
-    src: "proprietary/odm/lib/rfsa/adsp/oplusmss/unsigned/libQnnHtpV79Skel.so",
-    relative_install_path: "adsp/oplusmss/unsigned",
     device_specific: true,
 }
 
